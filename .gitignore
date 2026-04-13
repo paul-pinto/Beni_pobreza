@@ -1,0 +1,7 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# Outputs
+Rplots.pdf
